@@ -4,7 +4,7 @@
 
 This project focuses on analyzing sales performance and business operations of ElektroMax using Microsoft Power BI. The dashboard provides insights into sales, profitability, product performance, store performance, and customer behavior.
 
-The objective is to transform business data into meaningful insights through interactive dashboards to support data-driven decision-making.
+The objective is to transform business data into meaningful insights through interactive dashboards to support data-driven decision making.
 
 ## Dataset
 
